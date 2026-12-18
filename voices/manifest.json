@@ -1,0 +1,115 @@
+{
+ "repo": "https://raw.githubusercontent.com/jiakxiao/voice-dubbing-studio-voices/main/voices/",
+ "mirrors": [
+  "https://gh-proxy.com/"
+ ],
+ "note": "repo 是直连地址；国内不通时脚本按 mirrors 逐个重试（镜像前缀 + 完整直连 URL）。可用 --repo / --mirror 临时换源。",
+ "license": "个人非商业可用；禁止修改、转售、再分发、商用。商用须作者书面授权，公开使用须署名 https://github.com/jiakxiao/voice-dubbing-studio-voices",
+ "voices": [
+  {
+   "id": "zh-0012",
+   "name": "温柔女生",
+   "file": "zh-CN/0012_温柔女生_重录.wav",
+   "bytes": 2809896,
+   "sha256": "1c32a2668189318dcbd9bc61bc4d0eac59dd3972d4d998b82f6b6ca23f3a28a6"
+  },
+  {
+   "id": "zh-0006",
+   "name": "温柔男生",
+   "file": "zh-CN/0006_温柔男生_重录.wav",
+   "bytes": 908852,
+   "sha256": "ba6d1e04bf0f91e8362cf53d8e7264aef8ff65ebefe0139a63f84cfbce8d0901"
+  },
+  {
+   "id": "zh-0034",
+   "name": "主播男生",
+   "file": "zh-CN/0034_主播男生_重录.wav",
+   "bytes": 1657864,
+   "sha256": "cdd8ba1b22f1214c18edab5ecf8c92478b2865dbb5973597d2c7c0d7b672b830"
+  },
+  {
+   "id": "zh-a01",
+   "name": "狠辣大汉",
+   "file": "archetypes/a01_狠辣大汉.wav",
+   "bytes": 957310,
+   "sha256": "00f44c7ccd7f1ae80918b9dcd040e497cc1916f88ac97b320b61f0ba5c8f20ff"
+  },
+  {
+   "id": "zh-a02",
+   "name": "温柔婆婆",
+   "file": "archetypes/a02_温柔婆婆.wav",
+   "bytes": 693150,
+   "sha256": "916e05f0806c14987cfdfecdc65cf33f05d7dcddeb843089d373d11558c72912"
+  },
+  {
+   "id": "zh-a03",
+   "name": "慈祥爷爷",
+   "file": "archetypes/a03_慈祥爷爷.wav",
+   "bytes": 778478,
+   "sha256": "f0bb2c50dea51b94b3fd3390c49977b3e09b7743b837216aa47245bc6327ba25"
+  },
+  {
+   "id": "zh-a04",
+   "name": "幼稚少女",
+   "file": "archetypes/a04_幼稚少女.wav",
+   "bytes": 641786,
+   "sha256": "d965667ef3a11a00a3fbedaba627629fdd0f4e55e8162b163f91f375a954c538"
+  },
+  {
+   "id": "zh-a05",
+   "name": "温婉妇女",
+   "file": "archetypes/a05_温婉妇女.wav",
+   "bytes": 698330,
+   "sha256": "4e1b52cd0b3ccb96ba2689ba64800d0d35b9e37a87763f1c0d011f09ffd343af"
+  },
+  {
+   "id": "zh-a06",
+   "name": "正义男人",
+   "file": "archetypes/a06_正义男人.wav",
+   "bytes": 600922,
+   "sha256": "1def496c551f0a29b900504c36ef14a42aebb423b095403f452a2c9662368c8e"
+  },
+  {
+   "id": "zh-a07",
+   "name": "幼稚男孩",
+   "file": "archetypes/a07_幼稚男孩.wav",
+   "bytes": 591566,
+   "sha256": "eb94b31ac8f0504fb08e2cc46fb404e858cb5003a486c35916e2b8b06d85fa6a"
+  },
+  {
+   "id": "zh-a08",
+   "name": "温婉男人",
+   "file": "archetypes/a08_温婉男人.wav",
+   "bytes": 735270,
+   "sha256": "a3d7903e02956271de464e509bfb8deeb00fcc5409d483c881cf48a691c08a62"
+  },
+  {
+   "id": "zh-a09",
+   "name": "恶毒女人",
+   "file": "archetypes/a09_恶毒女人.wav",
+   "bytes": 1002470,
+   "sha256": "c7d3dd6d683f7c5479380bf1d66a267202deb054c539aef325391688a2d530b8"
+  },
+  {
+   "id": "zh-a10",
+   "name": "阴邪男人",
+   "file": "archetypes/a10_阴邪男人.wav",
+   "bytes": 913510,
+   "sha256": "81ef5eb8be040ed64c137db15c89d99088cdd8b8dc34fc9d932e25470cc21430"
+  },
+  {
+   "id": "zh-a10x-a",
+   "name": "阴邪男人A（备选）",
+   "file": "archetypes/a10x_阴邪男人A.wav",
+   "bytes": 836346,
+   "sha256": "81c7740a2c83b7fca9e2320ac5191583ef4d6856f1a82f992526dd619d403b6c"
+  },
+  {
+   "id": "zh-a10x-b",
+   "name": "阴邪男人B（备选）",
+   "file": "archetypes/a10x_阴邪男人B.wav",
+   "bytes": 769526,
+   "sha256": "7302ec423647e2b50e6abb103f0d0cab1741cebfb9ddde28b93a7f2a202ad3f1"
+  }
+ ]
+}
