@@ -118,7 +118,7 @@
  ],
  "optional": {
   "group": "samples",
-  "note": "横评样音与情绪示范，不装也不影响配音；--with-samples 才拉。",
+  "note": "横评样音与情绪示范，不在主分支（主分支只放 15 条音色，默认下载 9.9MB）。--with-samples 才拉这组，约 9.9MB。",
   "files": [
    {
     "id": "温柔女生_愤怒_冷火版",
@@ -162,6 +162,11 @@
     "bytes": 1554800,
     "sha256": "fefe536c3b8bfb9f3fb4c3770411e5791ffc35dd1cb4ac278f3d9400089b385c"
    }
+  ],
+  "repo": "https://raw.githubusercontent.com/jiakxiao/voice-dubbing-studio-voices/samples/",
+  "tarball": [
+   "https://codeload.github.com/jiakxiao/voice-dubbing-studio-voices/tar.gz/refs/heads/samples",
+   "https://api.github.com/repos/jiakxiao/voice-dubbing-studio-voices/tarball/samples"
   ]
  }
 }
