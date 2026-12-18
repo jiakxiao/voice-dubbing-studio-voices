@@ -3,7 +3,11 @@
  "mirrors": [
   "https://gh-proxy.com/"
  ],
- "note": "repo 是直连地址；国内不通时脚本按 mirrors 逐个重试（镜像前缀 + 完整直连 URL）。可用 --repo / --mirror 临时换源。",
+ "tarballs": [
+  "https://codeload.github.com/jiakxiao/voice-dubbing-studio-voices/tar.gz/refs/heads/main",
+  "https://api.github.com/repos/jiakxiao/voice-dubbing-studio-voices/tarball/main"
+ ],
+ "note": "repo 是官方直连；国内会断，脚本按 mirrors（镜像前缀 + 完整直连 URL）先试，单文件全挂再走 tarballs 整包兜底。可用 --repo / --mirror 换源。",
  "license": "个人非商业可用；禁止修改、转售、再分发、商用。商用须作者书面授权，公开使用须署名 https://github.com/jiakxiao/voice-dubbing-studio-voices",
  "voices": [
   {
@@ -111,5 +115,53 @@
    "bytes": 769526,
    "sha256": "7302ec423647e2b50e6abb103f0d0cab1741cebfb9ddde28b93a7f2a202ad3f1"
   }
- ]
+ ],
+ "optional": {
+  "group": "samples",
+  "note": "横评样音与情绪示范，不装也不影响配音；--with-samples 才拉。",
+  "files": [
+   {
+    "id": "温柔女生_愤怒_冷火版",
+    "file": "samples/emotion_demo/温柔女生_愤怒_冷火版.wav",
+    "bytes": 1914528,
+    "sha256": "8a49d559672ac26ee46a5fa30e26efa62f9717061f3362ec968a5d4a6ffd67bc"
+   },
+   {
+    "id": "温柔女生_愤怒_推荐版",
+    "file": "samples/emotion_demo/温柔女生_愤怒_推荐版.wav",
+    "bytes": 1222880,
+    "sha256": "87030687e697192fadef607454babe2a990eeafa988561c7411678ceaceafee2"
+   },
+   {
+    "id": "温柔女生_愤怒_激动对照",
+    "file": "samples/emotion_demo/温柔女生_愤怒_激动对照.wav",
+    "bytes": 1712100,
+    "sha256": "50e7cec61a78945476c260c8e67e79fefd6602fdf3e2051decdc613c95c32689"
+   },
+   {
+    "id": "温柔女生_愤怒_爆发版",
+    "file": "samples/emotion_demo/温柔女生_愤怒_爆发版.wav",
+    "bytes": 1127044,
+    "sha256": "1c5a430562f464296f972b635e876cb7615e7e3b8ef0934120e0d2d183bc2fb2"
+   },
+   {
+    "id": "主播男生_样音",
+    "file": "samples/voice_samples/主播男生_样音.wav",
+    "bytes": 1143616,
+    "sha256": "8670a46e7a4e6e7e83401ab840a3e8581bae193204e13a529fa7bb5c137ef021"
+   },
+   {
+    "id": "温柔女生_样音",
+    "file": "samples/voice_samples/温柔女生_样音.wav",
+    "bytes": 1677352,
+    "sha256": "821354663979c02b0260cb95bd6b46370ceb86de10e598270a5c011cbec46a89"
+   },
+   {
+    "id": "温柔男生_样音",
+    "file": "samples/voice_samples/温柔男生_样音.wav",
+    "bytes": 1554800,
+    "sha256": "fefe536c3b8bfb9f3fb4c3770411e5791ffc35dd1cb4ac278f3d9400089b385c"
+   }
+  ]
+ }
 }
